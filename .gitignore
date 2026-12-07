@@ -1,0 +1,14 @@
+
+# Arquivos temporários do Quartus
+db/
+incremental_db/
+greybox_tmp/
+
+# Resultados de compilação
+output_files/
+
+# Backups
+*.bak
+
+# Arquivos de bloqueio
+*.rdr.flock

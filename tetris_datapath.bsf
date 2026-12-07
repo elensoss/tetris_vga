@@ -1,0 +1,288 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 2018  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details.
+*/
+(header "symbol" (version "1.1"))
+(symbol
+	(rect 16 16 272 384)
+	(text "tetris_datapath" (rect 5 0 62 12)(font "Arial" ))
+	(text "inst" (rect 8 352 20 364)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "clk" (rect 0 0 10 12)(font "Arial" ))
+		(text "clk" (rect 21 27 31 39)(font "Arial" ))
+		(line (pt 0 32)(pt 16 32)(line_width 1))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "rst_n" (rect 0 0 21 12)(font "Arial" ))
+		(text "rst_n" (rect 21 43 42 55)(font "Arial" ))
+		(line (pt 0 48)(pt 16 48)(line_width 1))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "cmd_esq" (rect 0 0 37 12)(font "Arial" ))
+		(text "cmd_esq" (rect 21 59 58 71)(font "Arial" ))
+		(line (pt 0 64)(pt 16 64)(line_width 1))
+	)
+	(port
+		(pt 0 80)
+		(input)
+		(text "cmd_dir" (rect 0 0 33 12)(font "Arial" ))
+		(text "cmd_dir" (rect 21 75 54 87)(font "Arial" ))
+		(line (pt 0 80)(pt 16 80)(line_width 1))
+	)
+	(port
+		(pt 0 96)
+		(input)
+		(text "cmd_baixo" (rect 0 0 43 12)(font "Arial" ))
+		(text "cmd_baixo" (rect 21 91 64 103)(font "Arial" ))
+		(line (pt 0 96)(pt 16 96)(line_width 1))
+	)
+	(port
+		(pt 0 112)
+		(input)
+		(text "cmd_girar" (rect 0 0 41 12)(font "Arial" ))
+		(text "cmd_girar" (rect 21 107 62 119)(font "Arial" ))
+		(line (pt 0 112)(pt 16 112)(line_width 1))
+	)
+	(port
+		(pt 0 128)
+		(input)
+		(text "cmd_start" (rect 0 0 41 12)(font "Arial" ))
+		(text "cmd_start" (rect 21 123 62 135)(font "Arial" ))
+		(line (pt 0 128)(pt 16 128)(line_width 1))
+	)
+	(port
+		(pt 0 144)
+		(input)
+		(text "cmd_reset" (rect 0 0 43 12)(font "Arial" ))
+		(text "cmd_reset" (rect 21 139 64 151)(font "Arial" ))
+		(line (pt 0 144)(pt 16 144)(line_width 1))
+	)
+	(port
+		(pt 0 160)
+		(input)
+		(text "nivel_in[3..0]" (rect 0 0 49 12)(font "Arial" ))
+		(text "nivel_in[3..0]" (rect 21 155 70 167)(font "Arial" ))
+		(line (pt 0 160)(pt 16 160)(line_width 3))
+	)
+	(port
+		(pt 0 176)
+		(input)
+		(text "st_clear" (rect 0 0 31 12)(font "Arial" ))
+		(text "st_clear" (rect 21 171 52 183)(font "Arial" ))
+		(line (pt 0 176)(pt 16 176)(line_width 1))
+	)
+	(port
+		(pt 0 192)
+		(input)
+		(text "st_spawn" (rect 0 0 37 12)(font "Arial" ))
+		(text "st_spawn" (rect 21 187 58 199)(font "Arial" ))
+		(line (pt 0 192)(pt 16 192)(line_width 1))
+	)
+	(port
+		(pt 0 208)
+		(input)
+		(text "st_test" (rect 0 0 27 12)(font "Arial" ))
+		(text "st_test" (rect 21 203 48 215)(font "Arial" ))
+		(line (pt 0 208)(pt 16 208)(line_width 1))
+	)
+	(port
+		(pt 0 224)
+		(input)
+		(text "st_apply" (rect 0 0 34 12)(font "Arial" ))
+		(text "st_apply" (rect 21 219 55 231)(font "Arial" ))
+		(line (pt 0 224)(pt 16 224)(line_width 1))
+	)
+	(port
+		(pt 0 240)
+		(input)
+		(text "st_wait" (rect 0 0 27 12)(font "Arial" ))
+		(text "st_wait" (rect 21 235 48 247)(font "Arial" ))
+		(line (pt 0 240)(pt 16 240)(line_width 1))
+	)
+	(port
+		(pt 0 256)
+		(input)
+		(text "st_lock" (rect 0 0 28 12)(font "Arial" ))
+		(text "st_lock" (rect 21 251 49 263)(font "Arial" ))
+		(line (pt 0 256)(pt 16 256)(line_width 1))
+	)
+	(port
+		(pt 0 272)
+		(input)
+		(text "st_scan" (rect 0 0 31 12)(font "Arial" ))
+		(text "st_scan" (rect 21 267 52 279)(font "Arial" ))
+		(line (pt 0 272)(pt 16 272)(line_width 1))
+	)
+	(port
+		(pt 0 288)
+		(input)
+		(text "st_gameover" (rect 0 0 54 12)(font "Arial" ))
+		(text "st_gameover" (rect 21 283 75 295)(font "Arial" ))
+		(line (pt 0 288)(pt 16 288)(line_width 1))
+	)
+	(port
+		(pt 0 304)
+		(input)
+		(text "ram_data_r[3..0]" (rect 0 0 68 12)(font "Arial" ))
+		(text "ram_data_r[3..0]" (rect 21 299 89 311)(font "Arial" ))
+		(line (pt 0 304)(pt 16 304)(line_width 3))
+	)
+	(port
+		(pt 0 320)
+		(input)
+		(text "rom_data[15..0]" (rect 0 0 62 12)(font "Arial" ))
+		(text "rom_data[15..0]" (rect 21 315 83 327)(font "Arial" ))
+		(line (pt 0 320)(pt 16 320)(line_width 3))
+	)
+	(port
+		(pt 256 32)
+		(output)
+		(text "fsm_rst" (rect 0 0 33 12)(font "Arial" ))
+		(text "fsm_rst" (rect 202 27 235 39)(font "Arial" ))
+		(line (pt 256 32)(pt 240 32)(line_width 1))
+	)
+	(port
+		(pt 256 48)
+		(output)
+		(text "done_op" (rect 0 0 34 12)(font "Arial" ))
+		(text "done_op" (rect 201 43 235 55)(font "Arial" ))
+		(line (pt 256 48)(pt 240 48)(line_width 1))
+	)
+	(port
+		(pt 256 64)
+		(output)
+		(text "colisao" (rect 0 0 25 12)(font "Arial" ))
+		(text "colisao" (rect 210 59 235 71)(font "Arial" ))
+		(line (pt 256 64)(pt 240 64)(line_width 1))
+	)
+	(port
+		(pt 256 80)
+		(output)
+		(text "tem_acao" (rect 0 0 40 12)(font "Arial" ))
+		(text "tem_acao" (rect 195 75 235 87)(font "Arial" ))
+		(line (pt 256 80)(pt 240 80)(line_width 1))
+	)
+	(port
+		(pt 256 96)
+		(output)
+		(text "em_spawn" (rect 0 0 43 12)(font "Arial" ))
+		(text "em_spawn" (rect 192 91 235 103)(font "Arial" ))
+		(line (pt 256 96)(pt 240 96)(line_width 1))
+	)
+	(port
+		(pt 256 112)
+		(output)
+		(text "eh_descida" (rect 0 0 44 12)(font "Arial" ))
+		(text "eh_descida" (rect 191 107 235 119)(font "Arial" ))
+		(line (pt 256 112)(pt 240 112)(line_width 1))
+	)
+	(port
+		(pt 256 128)
+		(output)
+		(text "ram_addr_a[8..0]" (rect 0 0 70 12)(font "Arial" ))
+		(text "ram_addr_a[8..0]" (rect 165 123 235 135)(font "Arial" ))
+		(line (pt 256 128)(pt 240 128)(line_width 3))
+	)
+	(port
+		(pt 256 144)
+		(output)
+		(text "ram_data_w[3..0]" (rect 0 0 70 12)(font "Arial" ))
+		(text "ram_data_w[3..0]" (rect 165 139 235 151)(font "Arial" ))
+		(line (pt 256 144)(pt 240 144)(line_width 3))
+	)
+	(port
+		(pt 256 160)
+		(output)
+		(text "ram_we_a" (rect 0 0 43 12)(font "Arial" ))
+		(text "ram_we_a" (rect 192 155 235 167)(font "Arial" ))
+		(line (pt 256 160)(pt 240 160)(line_width 1))
+	)
+	(port
+		(pt 256 176)
+		(output)
+		(text "rom_addr[4..0]" (rect 0 0 61 12)(font "Arial" ))
+		(text "rom_addr[4..0]" (rect 174 171 235 183)(font "Arial" ))
+		(line (pt 256 176)(pt 240 176)(line_width 3))
+	)
+	(port
+		(pt 256 192)
+		(output)
+		(text "peca_x[4..0]" (rect 0 0 50 12)(font "Arial" ))
+		(text "peca_x[4..0]" (rect 185 187 235 199)(font "Arial" ))
+		(line (pt 256 192)(pt 240 192)(line_width 3))
+	)
+	(port
+		(pt 256 208)
+		(output)
+		(text "peca_y[5..0]" (rect 0 0 50 12)(font "Arial" ))
+		(text "peca_y[5..0]" (rect 185 203 235 215)(font "Arial" ))
+		(line (pt 256 208)(pt 240 208)(line_width 3))
+	)
+	(port
+		(pt 256 224)
+		(output)
+		(text "peca_cor[2..0]" (rect 0 0 57 12)(font "Arial" ))
+		(text "peca_cor[2..0]" (rect 178 219 235 231)(font "Arial" ))
+		(line (pt 256 224)(pt 240 224)(line_width 3))
+	)
+	(port
+		(pt 256 240)
+		(output)
+		(text "peca_mask[15..0]" (rect 0 0 70 12)(font "Arial" ))
+		(text "peca_mask[15..0]" (rect 165 235 235 247)(font "Arial" ))
+		(line (pt 256 240)(pt 240 240)(line_width 3))
+	)
+	(port
+		(pt 256 256)
+		(output)
+		(text "linhas_limpas_qtd[2..0]" (rect 0 0 89 12)(font "Arial" ))
+		(text "linhas_limpas_qtd[2..0]" (rect 146 251 235 263)(font "Arial" ))
+		(line (pt 256 256)(pt 240 256)(line_width 3))
+	)
+	(port
+		(pt 256 272)
+		(output)
+		(text "linhas_limpas_stb" (rect 0 0 69 12)(font "Arial" ))
+		(text "linhas_limpas_stb" (rect 166 267 235 279)(font "Arial" ))
+		(line (pt 256 272)(pt 240 272)(line_width 1))
+	)
+	(port
+		(pt 256 288)
+		(output)
+		(text "novo_jogo_stb" (rect 0 0 59 12)(font "Arial" ))
+		(text "novo_jogo_stb" (rect 176 283 235 295)(font "Arial" ))
+		(line (pt 256 288)(pt 240 288)(line_width 1))
+	)
+	(port
+		(pt 256 304)
+		(output)
+		(text "game_over_flag" (rect 0 0 67 12)(font "Arial" ))
+		(text "game_over_flag" (rect 168 299 235 311)(font "Arial" ))
+		(line (pt 256 304)(pt 240 304)(line_width 1))
+	)
+	(drawing
+		(rectangle (rect 16 16 240 352)(line_width 1))
+	)
+)

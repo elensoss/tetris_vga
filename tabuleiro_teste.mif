@@ -1,0 +1,45 @@
+DEPTH = 512;
+WIDTH = 4;
+ADDRESS_RADIX = HEX;
+DATA_RADIX = DEC;
+
+CONTENT
+BEGIN
+[000..1FF] : 0;
+
+-- Linha 16 (0x10_) : topo das peças T(6), S(5) e Z(7)
+102 : 6;
+105 : 5;
+106 : 5;
+107 : 7;
+108 : 7;
+
+-- Linha 17 (0x11_) : ponta do J(2), base do T(6), base do S(5) e base do Z(7)
+110 : 2;
+111 : 6;
+112 : 6;
+113 : 6;
+114 : 5;
+115 : 5;
+118 : 7;
+119 : 7;
+
+-- Linha 18 (0x12_) : base do J(2), topo do O(4) e ponta do L(3)
+120 : 2;
+121 : 2;
+122 : 2;
+124 : 4;
+125 : 4;
+128 : 3;
+
+-- Linha 19 (0x13_) : peça I(1), base do O(4) e base do L(3)
+130 : 1;
+131 : 1;
+132 : 1;
+133 : 1;
+134 : 4;
+135 : 4;
+136 : 3;
+137 : 3;
+138 : 3;
+END;

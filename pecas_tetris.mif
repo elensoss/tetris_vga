@@ -1,0 +1,55 @@
+DEPTH = 32;
+WIDTH = 16;
+ADDRESS_RADIX = HEX;
+DATA_RADIX = HEX;
+
+CONTENT
+BEGIN
+-- Tipo 0: Vazio
+00 : 0000;
+01 : 0000;
+02 : 0000;
+03 : 0000;
+
+-- Tipo 1: Peça I (Ciano)
+04 : 0F00;
+05 : 2222;
+06 : 00F0;
+07 : 4444;
+
+-- Tipo 2: Peça J (Azul)
+08 : 8E00;
+09 : 6440;
+0A : 0E20;
+0B : 44C0;
+
+-- Tipo 3: Peça L (Laranja)
+0C : 2E00;
+0D : 4460;
+0E : 0E80;
+0F : C440;
+
+-- Tipo 4: Peça O (Amarelo)
+10 : 6600;
+11 : 6600;
+12 : 6600;
+13 : 6600;
+
+-- Tipo 5: Peça S (Verde)
+14 : 6C00;
+15 : 4620;
+16 : 06C0;
+17 : 8C40;
+
+-- Tipo 6: Peça T (Roxo)
+18 : 4E00;
+19 : 4640;
+1A : 0E40;
+1B : 4C40;
+
+-- Tipo 7: Peça Z (Vermelho)
+1C : C600;
+1D : 2640;
+1E : 0C60;
+1F : 4C80;
+END;
