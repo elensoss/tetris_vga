@@ -282,6 +282,13 @@ refer to the applicable agreement for further details.
 		(text "game_over_flag" (rect 168 299 235 311)(font "Arial" ))
 		(line (pt 256 304)(pt 240 304)(line_width 1))
 	)
+	(port
+		(pt 256 320)
+		(output)
+		(text "prox_tipo[2..0]" (rect 0 0 56 12)(font "Arial" ))
+		(text "prox_tipo[2..0]" (rect 179 315 235 327)(font "Arial" ))
+		(line (pt 256 320)(pt 240 320)(line_width 3))
+	)
 	(drawing
 		(rectangle (rect 16 16 240 352)(line_width 1))
 	)
